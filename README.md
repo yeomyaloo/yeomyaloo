@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/yeomyaloo" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;&nbsp;
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://yeomyaloo.github.io/portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-3182F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;
   <a href="https://yeomyaloo.github.io/yeomyaloo.github.io-infra/" target="_blank"><img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=hugo&logoColor=white" alt="Blog" /></a>
 </p>
 
@@ -14,6 +14,8 @@
 ## 👨‍💻 About Me
 
 풀스택과 프론트엔드 프로젝트를 거쳐, 지금은 **AI 기반 개발 방식**을 만들고 있습니다.
+
+> 📄 **경력기술서·포트폴리오**: [한국어](https://yeomyaloo.github.io/portfolio/) · [English](https://yeomyaloo.github.io/portfolio/en/)
 
 - 풀스택 프로젝트 2건, 프론트엔드 프로젝트 1건 수행
 - 현재 **하네스 엔지니어링**을 도입해 **Claude 기반 개발 표준**을 만들고 있습니다

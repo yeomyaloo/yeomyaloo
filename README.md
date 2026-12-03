@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/yeomyaloo" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;&nbsp;
-  <a href="https://yeomyaloo.github.io/portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-3182F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;
+  <!-- <a href="https://yeomyaloo.github.io/portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-3182F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp; -->
   <a href="https://yeomyaloo.github.io/yeomyaloo.github.io-infra/" target="_blank"><img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=hugo&logoColor=white" alt="Blog" /></a>
 </p>
 

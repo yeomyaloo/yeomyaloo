@@ -1,6 +1,6 @@
 <h1 align="center" style="margin-bottom: 0; color: #58A6FF;">염휘주 (Hwiju Yeom)</h1>
 <p align="center" style="margin-top: 0;">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=500&lines=Full-Stack+%26+Frontend+Developer;Harness+Engineering+with+Claude;Catching+security+bugs+with+Cotcha;Making+slow+screens+fast" alt="Typing subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=500&lines=Software+Engineer+%C2%B7+Full-Stack+%C2%B7+Infra+%C2%B7+AI;Harness+Engineering+with+Claude;Catching+security+bugs+with+Cotcha;Making+slow+screens+fast" alt="Typing subtitle" />
 </p>
 
 <p align="center">
@@ -13,14 +13,14 @@
 
 ## 👨‍💻 About Me
 
-풀스택과 프론트엔드 프로젝트를 거쳐, 지금은 **AI 기반 개발 방식**을 만들고 있습니다.
+풀스택·프론트엔드 프로젝트를 거쳐, 지금은 **AI 기반 개발 표준**을 만들고 사내 서비스의 **서버 인프라**를 맡고 있습니다.
 
 > 📄 **경력기술서·포트폴리오**: [한국어](https://yeomyaloo.github.io/portfolio/) · [English](https://yeomyaloo.github.io/portfolio/en/)
 
 - 풀스택 프로젝트 2건, 프론트엔드 프로젝트 1건 수행
-- 현재 **하네스 엔지니어링**을 도입해 **Claude 기반 개발 표준**을 만들고 있습니다
+- **하네스 엔지니어링**으로 **Claude 기반 개발 표준**을 만들어 전사에 확산하고, 전사 배포 프로젝트 **파워스타**에 적용해 검증하고 있습니다
 - 직접 만든 AI 코드 보안 점검 도구 <b><a href="https://github.com/yeomyaloo/cotcha-net">Cotcha</a></b>로 오픈소스 취약점을 찾아 <b><a href="https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9">GitHub Security Advisory Reporter 크레딧</a></b>을 받았습니다 (<a href="https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9">GHSA-fc78-fx83-q5f9</a>)
-- 관심 분야: **AX**(AI 전환), **AI**, **인프라**, **보안**
+- 관심 분야: **AI**, **인프라**, **보안**
 
 > AI가 코드를 쓰는 시대, 개발자의 일은 **무엇을 왜 만들지 판단하는 것**이라고 믿습니다.  
 > AI를 도구로 다루되 결과에는 끝까지 책임지는 개발자가 되겠습니다.
@@ -40,13 +40,18 @@
   <tbody>
     <tr>
       <td>🤖 AI 기반 개발 표준 정립</td>
-      <td align="center">진행 중</td>
-      <td>하네스 엔지니어링 도입, Claude 기반 개발 표준 수립</td>
+      <td align="center">2026 ~ 현재</td>
+      <td>6인 팀 · 인프라·개발 담당<br/>하네스(CLAUDE.md 규칙) 설계, AI 실행 환경·권한 구성, AI 작업 시간 측정 체계</td>
     </tr>
     <tr>
-      <td>🌍 유럽 딜러 서비스</td>
-      <td align="center">2025.06 ~</td>
-      <td>프론트엔드</td>
+      <td>⚡ 파워스타 (표준 적용 프로젝트)</td>
+      <td align="center">2026.08 ~ 2027.01 (예정)</td>
+      <td>개발자 3인 중 서버 인프라 담당<br/>Docker Compose 구성, GitHub Actions CI/CD·롤백, Spring Security(JWT)</td>
+    </tr>
+    <tr>
+      <td>🌍 딜러 렌탈 서비스 (유럽 12개국)</td>
+      <td align="center">2025.06 ~ 2026.12</td>
+      <td>프론트엔드 전반 · 개발자 6명 중 커밋 비중 1위 (32.5%)<br/>HERE Maps 지도·검색, KPI·렌탈 현황 대시보드(FullCalendar Premium)</td>
     </tr>
     <tr>
       <td>📞 완성차 고객센터</td>
@@ -82,7 +87,7 @@
 | --- | --- |
 | 오픈소스 보안 취약점 제보 | 직접 만든 보안 점검 도구 <b>Cotcha</b>로 OPanel의 자격증명 해싱 취약점(CWE-916, 심각도 High) 발견·제보<br/>Reporter 크레딧, v2.2.11에서 수정 · [GHSA-fc78-fx83-q5f9](https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9) |
 | Cotcha — AI 코드 보안 점검 도구 | 공용 엔진 + 에이전트 서버 + Claude Code 플러그인 + 웹 대시보드, Java/Spring·Python/FastAPI 지원<br/>[cotcha-trail](https://github.com/yeomyaloo/cotcha-trail) · [cotcha-net](https://github.com/yeomyaloo/cotcha-net) · [cotcha-pocket](https://github.com/yeomyaloo/cotcha-pocket) · [cotcha-jar](https://github.com/yeomyaloo/cotcha-jar) |
-| Ripple — CR 영향도 분석기 | 변경 요청(CR)이 코드 어디에 영향을 주는지 분석<br/>[ripple](https://github.com/yeomyaloo/ripple) |
+| Ripple — CR 영향도 분석기 | 변경 요청(CR)이 코드 어디에 영향을 주는지 분석 · 사내 AI 업무혁신 콘테스트 출품, 팀 리더<br/>MCP 도구 17종, 단위 테스트 83개·화면 테스트 47/47 통과<br/>[ripple](https://github.com/yeomyaloo/ripple) |
 | AI 기반 개발 표준 전사 확산 | AI를 활용한 개발 표준을 만들어 조직 전체에 적용 |
 | OAuth 인증·인가 구현 | OAuth 기반 로그인 인증과 권한별 접근 제어 구현 |
 | 공통코드 트리 구조 개선 | 계속 렌더링되던 화면 → **2분 이내** → **10초 이내** |

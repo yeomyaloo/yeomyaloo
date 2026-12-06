@@ -15,7 +15,7 @@
 
 풀스택·프론트엔드 프로젝트를 거쳐, 지금은 **AI 기반 개발 표준**을 만들고 사내 서비스의 **서버 인프라**를 맡고 있습니다.
 
-> 📄 **경력기술서·포트폴리오**: [한국어](https://yeomyaloo.github.io/portfolio/) · [English](https://yeomyaloo.github.io/portfolio/en/)
+<!--> 📄 **경력기술서·포트폴리오**: [한국어](https://yeomyaloo.github.io/portfolio/) · [English](https://yeomyaloo.github.io/portfolio/en/)-->
 
 - 풀스택 프로젝트 2건, 프론트엔드 프로젝트 1건 수행
 - **하네스 엔지니어링**으로 **Claude 기반 개발 표준**을 만들어 전사에 확산하고, 전사 배포 프로젝트 **파워스타**에 적용해 검증하고 있습니다

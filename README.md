@@ -87,14 +87,15 @@
 
 | 작업 | 결과 |
 | --- | --- |
-| 오픈소스 보안 취약점 제보 | 직접 만든 보안 점검 도구 <b>Cotcha</b>로 OPanel의 자격증명 해싱 취약점(CWE-916, 심각도 High) 발견·제보<br/>Reporter 크레딧, v2.2.11에서 수정 · [GHSA-fc78-fx83-q5f9](https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9) |
-| Cotcha — AI 코드 보안 점검 도구 | 공용 엔진 + 에이전트 서버 + Claude Code 플러그인 + 웹 대시보드, Java/Spring·Python/FastAPI 지원<br/>[cotcha-trail](https://github.com/yeomyaloo/cotcha-trail) · [cotcha-net](https://github.com/yeomyaloo/cotcha-net) · [cotcha-pocket](https://github.com/yeomyaloo/cotcha-pocket) · [cotcha-jar](https://github.com/yeomyaloo/cotcha-jar) |
-| Ripple — CR 영향도 분석기 | 변경 요청(CR)이 코드 어디에 영향을 주는지 분석 · 사내 AI 업무혁신 콘테스트 출품, 팀 리더<br/>MCP 도구 17종, 단위 테스트 83개·화면 테스트 47/47 통과<br/>[ripple](https://github.com/yeomyaloo/ripple) |
-| 웹 해킹 실습 환경 구축 | 우리FISA 2기 기술 세미나 — Spring 실습 앱을 직접 구축해 XSS·SQL 인젝션·CSRF 공격 시연, 출력 이스케이프·CSP / PreparedStatement·ORM / CSRF 토큰으로 방어<br/>실습 환경 구축·시연·방어 조사 전담 · [발표 자료](https://docs.google.com/presentation/d/1Lda5QIivJrpxpSzZnDDdTaja7NTBZ2Ay7_7KJwXlCyA/edit?usp=sharing) |
 | AI 기반 개발 표준 전사 확산 | AI를 활용한 개발 표준을 만들어 조직 전체에 적용 |
 | OAuth 인증·인가 구현 | OAuth 기반 로그인 인증과 권한별 접근 제어 구현 |
-| 공통코드 트리 구조 개선 | 계속 렌더링되던 화면 → **2분 이내** → **10초 이내** |
 | 검색 UI 개발 | 자동완성, 필터, 연관검색어 구현 |
+| 공통코드 트리 구조 개선 | 계속 렌더링되던 화면 → **2분 이내** → **10초 이내** |
+| Cotcha — AI 코드 보안 점검 도구 | 공용 엔진 + 에이전트 서버 + Claude Code 플러그인 + 웹 대시보드, Java/Spring·Python/FastAPI 지원<br/>[cotcha-trail](https://github.com/yeomyaloo/cotcha-trail) · [cotcha-net](https://github.com/yeomyaloo/cotcha-net) · [cotcha-pocket](https://github.com/yeomyaloo/cotcha-pocket) · [cotcha-jar](https://github.com/yeomyaloo/cotcha-jar) |
+| 오픈소스 보안 취약점 제보 | 직접 만든 보안 점검 도구 <b>Cotcha</b>로 OPanel의 자격증명 해싱 취약점(CWE-916, 심각도 High) 발견·제보<br/>Reporter 크레딧, v2.2.11에서 수정 · [GHSA-fc78-fx83-q5f9](https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9) |
+| Ripple — CR 영향도 분석기 | 변경 요청(CR)이 코드 어디에 영향을 주는지 분석 · 사내 AI 업무혁신 콘테스트 출품, 팀 리더<br/>MCP 도구 17종, 단위 테스트 83개·화면 테스트 47/47 통과<br/>[ripple](https://github.com/yeomyaloo/ripple) |
+| 🎓 웹 해킹 실습 환경 구축 (우리FISA) | 우리FISA 2기 기술 세미나 — Spring 실습 앱을 직접 구축해 XSS·SQL 인젝션·CSRF 공격 시연, 출력 이스케이프·CSP / PreparedStatement·ORM / CSRF 토큰으로 방어<br/>실습 환경 구축·시연·방어 조사 전담 · [발표 자료](https://docs.google.com/presentation/d/1Lda5QIivJrpxpSzZnDDdTaja7NTBZ2Ay7_7KJwXlCyA/edit?usp=sharing) |
+| 🎓 우리카드 가족결합 서비스 (우리FISA) | 융합해커톤 5인 팀 — 1차 피드백을 반영해 2차 결과물 완성, **우수상** 수상<br/>[WooriCardHackathon](https://github.com/yeomyaloo/WooriCardHackathon) · [상장](https://github.com/yeomyaloo/WooriCardHackathon/blob/main/docs/award.jpg) |
 
 <hr />
 

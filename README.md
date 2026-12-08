@@ -3,6 +3,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=500&lines=Software+Engineer+%C2%B7+Full-Stack+%C2%B7+Infra+%C2%B7+AI;Harness+Engineering+with+Claude;Catching+security+bugs+with+Cotcha;Making+slow+screens+fast" alt="Typing subtitle" />
 </p>
 
+<p align="center"><a href="https://github.com/yeomyaloo/yeomyaloo/blob/main/README.en.md">English</a> · 한국어</p>
+
 <p align="center">
   <a href="https://github.com/yeomyaloo" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;&nbsp;
   <!-- <a href="https://yeomyaloo.github.io/portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-3182F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp; -->

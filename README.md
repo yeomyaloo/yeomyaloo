@@ -99,6 +99,22 @@
 
 <hr />
 
+## 🔐 Security Labs
+
+**접근을 통제하고 → 감사 기록을 남기고 → 기록과 계정을 점검하고 → 우회 경로를 막고 → 장애를 정리하는** 보안 운영 실습 시리즈입니다.
+실습 5개는 실제 서버·DB(Oracle 23ai, SQL Server 2022 등)를 띄워 GitHub Actions 에서 매번 기대 결과와 비교해 검증하고, 그 과정에서 겪은 장애는 사례집에 정리했습니다.
+
+| 저장소 | 내용 |
+| --- | --- |
+| [access-control-lab](https://github.com/yeomyaloo/access-control-lab) | Teleport 게이트웨이로 서버·DB 접근제어, 세션 녹화·쿼리 감사 |
+| [db-audit-lab](https://github.com/yeomyaloo/db-audit-lab) | Oracle·SQL Server 권한 분리와 네이티브 감사, 감사 기록을 공통 JSONL 로 정규화 |
+| [log-sentinel](https://github.com/yeomyaloo/log-sentinel) | SSH·웹·게이트웨이·DB 감사 로그 탐지, 자동 차단, 월간 접속기록 점검 보고서 |
+| [account-audit](https://github.com/yeomyaloo/account-audit) | Linux·Oracle·SQL Server 계정 점검(휴면·공유·과다 권한·만료·관리대장 대조), 점검 대상 30곳 기대 결과와 일치 |
+| [bypass-block-lab](https://github.com/yeomyaloo/bypass-block-lab) | 게이트웨이만 DB 접속 허용(방화벽·INVITED_NODES·로그온 트리거)과 우회 접속 탐지, 3단계 × 6개 접속 21항목 일치 |
+| [troubleshooting-casebook](https://github.com/yeomyaloo/troubleshooting-casebook) | 실습에서 실제로 겪은 장애 13건(증상 → 원인 → 조치 → 재발 방지)과 접속 장애 런북 |
+
+<hr />
+
 ## 📊 GitHub Analytics
 
 <p align="center">

@@ -113,7 +113,7 @@ The 5 labs start real servers and databases (Oracle 23ai, SQL Server 2022 and ot
 | [log-sentinel](https://github.com/yeomyaloo/log-sentinel) | Detection on SSH, web, gateway and DB audit logs, auto-blocking, monthly access-record review report |
 | [account-audit](https://github.com/yeomyaloo/account-audit) | Account review for Linux, Oracle, SQL Server (dormant, shared, excess privilege, expiry, register check); all 30 checked targets match the expected results |
 | [bypass-block-lab](https://github.com/yeomyaloo/bypass-block-lab) | Gateway-only DB access (firewall, INVITED_NODES, logon trigger) and bypass detection; all 21 checks across 3 levels × 6 attempts match |
-| [troubleshooting-casebook](https://github.com/yeomyaloo/troubleshooting-casebook) | 13 real incidents from the labs (symptom → cause → fix → prevention) and connection-failure runbooks |
+| [troubleshooting-casebook](https://github.com/yeomyaloo/troubleshooting-casebook) | 14 real incidents from the labs (symptom → cause → fix → prevention) and connection-failure runbooks |
 
 <hr />
 

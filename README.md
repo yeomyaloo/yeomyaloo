@@ -114,7 +114,7 @@
 | [log-sentinel](https://github.com/yeomyaloo/log-sentinel) | SSH·웹·게이트웨이·DB 감사 로그 탐지, 자동 차단, 월간 접속기록 점검 보고서 |
 | [account-audit](https://github.com/yeomyaloo/account-audit) | Linux·Oracle·SQL Server 계정 점검(휴면·공유·과다 권한·만료·관리대장 대조), 점검 대상 30곳 기대 결과와 일치 |
 | [bypass-block-lab](https://github.com/yeomyaloo/bypass-block-lab) | 게이트웨이만 DB 접속 허용(방화벽·INVITED_NODES·로그온 트리거)과 우회 접속 탐지, 3단계 × 6개 접속 21항목 일치 |
-| [troubleshooting-casebook](https://github.com/yeomyaloo/troubleshooting-casebook) | 실습에서 실제로 겪은 장애 13건(증상 → 원인 → 조치 → 재발 방지)과 접속 장애 런북 |
+| [troubleshooting-casebook](https://github.com/yeomyaloo/troubleshooting-casebook) | 실습에서 실제로 겪은 장애 14건(증상 → 원인 → 조치 → 재발 방지)과 접속 장애 런북 |
 
 <hr />
 

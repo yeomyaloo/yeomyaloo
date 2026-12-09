@@ -24,7 +24,7 @@ After full-stack and front-end projects, I now build an **AI-based development s
 - Delivered 2 full-stack projects and 1 front-end project
 - Built a **Claude-based development standard** through **harness engineering**, rolled it out company-wide, and am validating it on **Power Star**, a company-wide project
 - Found an open-source vulnerability with <b><a href="https://github.com/yeomyaloo/cotcha-net">Cotcha</a></b>, my own AI code security scanner, and received a <b><a href="https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9">GitHub Security Advisory reporter credit</a></b> (<a href="https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9">GHSA-fc78-fx83-q5f9</a>)
-- Built a <b><a href="#-security-labs">security operations lab series</a></b> (6 repositories) that reproduces server/DB access control, audit logging, account review and bypass blocking on real Oracle and SQL Server, verified in CI
+- Built a <b><a href="#-security-labs">security operations lab set</a></b> (<a href="https://github.com/yeomyaloo/db-security-labs">db-security-labs</a>, 6 labs) that reproduces server/DB access control, audit logging, account review and bypass blocking on real Oracle and SQL Server, verified in CI
 - Interests: **AI**, **infrastructure**, **security**
 
 > In an era where AI writes code, I believe a developer's job is **deciding what to build and why**.  
@@ -103,17 +103,17 @@ After full-stack and front-end projects, I now build an **AI-based development s
 
 ## 🔐 Security Labs
 
-A security operations lab series: **control access → keep audit records → review records and accounts → close bypass paths → write up incidents**.
+A security operations lab set: **control access → keep audit records → review records and accounts → close bypass paths → write up incidents**. All of it lives in one repository, **[db-security-labs](https://github.com/yeomyaloo/db-security-labs)**.
 The 5 labs start real servers and databases (Oracle 23ai, SQL Server 2022 and others) in GitHub Actions and compare every run with the expected results; incidents hit along the way are written up in the casebook.
 
-| Repository | What it does |
+| Lab | What it does |
 | --- | --- |
-| [access-control-lab](https://github.com/yeomyaloo/access-control-lab) | Server/DB access control with a Teleport gateway, session recording, query audit |
-| [db-audit-lab](https://github.com/yeomyaloo/db-audit-lab) | Oracle / SQL Server separation of duties and native audit, audit records normalized to a common JSONL |
-| [log-sentinel](https://github.com/yeomyaloo/log-sentinel) | Detection on SSH, web, gateway and DB audit logs, auto-blocking, monthly access-record review report |
-| [account-audit](https://github.com/yeomyaloo/account-audit) | Account review for Linux, Oracle, SQL Server (dormant, shared, excess privilege, expiry, register check); all 30 checked targets match the expected results |
-| [bypass-block-lab](https://github.com/yeomyaloo/bypass-block-lab) | Gateway-only DB access (firewall, INVITED_NODES, logon trigger) and bypass detection; all 21 checks across 3 levels × 6 attempts match |
-| [troubleshooting-casebook](https://github.com/yeomyaloo/troubleshooting-casebook) | 14 real incidents from the labs (symptom → cause → fix → prevention) and connection-failure runbooks |
+| [access-control-lab](https://github.com/yeomyaloo/db-security-labs/tree/main/access-control-lab) | Server/DB access control with a Teleport gateway, session recording, query audit |
+| [db-audit-lab](https://github.com/yeomyaloo/db-security-labs/tree/main/db-audit-lab) | Oracle / SQL Server separation of duties and native audit, audit records normalized to a common JSONL |
+| [log-sentinel](https://github.com/yeomyaloo/db-security-labs/tree/main/log-sentinel) | Detection on SSH, web, gateway and DB audit logs, auto-blocking, monthly access-record review report |
+| [account-audit](https://github.com/yeomyaloo/db-security-labs/tree/main/account-audit) | Account review for Linux, Oracle, SQL Server (dormant, shared, excess privilege, expiry, register check); all 30 checked targets match the expected results |
+| [bypass-block-lab](https://github.com/yeomyaloo/db-security-labs/tree/main/bypass-block-lab) | Gateway-only DB access (firewall, INVITED_NODES, logon trigger) and bypass detection; all 21 checks across 3 levels × 6 attempts match |
+| [troubleshooting-casebook](https://github.com/yeomyaloo/db-security-labs/tree/main/troubleshooting-casebook) | 14 real incidents from the labs (symptom → cause → fix → prevention) and connection-failure runbooks |
 
 <hr />
 

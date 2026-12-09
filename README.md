@@ -24,7 +24,7 @@
 - 풀스택 프로젝트 2건, 프론트엔드 프로젝트 1건 수행
 - **하네스 엔지니어링**으로 **Claude 기반 개발 표준**을 만들어 전사에 확산하고, 전사 배포 프로젝트 **파워스타**에 적용해 검증하고 있습니다
 - 직접 만든 AI 코드 보안 점검 도구 <b><a href="https://github.com/yeomyaloo/cotcha-net">Cotcha</a></b>로 오픈소스 취약점을 찾아 <b><a href="https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9">GitHub Security Advisory Reporter 크레딧</a></b>을 받았습니다 (<a href="https://github.com/opanel-mc/opanel/security/advisories/GHSA-fc78-fx83-q5f9">GHSA-fc78-fx83-q5f9</a>)
-- 서버·DB 접근제어, 감사 로그, 계정 점검, 우회 접속 차단을 실제 Oracle·SQL Server로 재현하고 CI로 검증한 <b><a href="#-security-labs">보안 운영 실습 시리즈</a></b>를 만들었습니다 (저장소 6개)
+- 서버·DB 접근제어, 감사 로그, 계정 점검, 우회 접속 차단을 실제 Oracle·SQL Server로 재현하고 CI로 검증한 <b><a href="#-security-labs">보안 운영 실습</a></b>을 만들었습니다 (<a href="https://github.com/yeomyaloo/db-security-labs">db-security-labs</a>, 실습 6개)
 - 관심 분야: **AI**, **인프라**, **보안**
 
 > AI가 코드를 쓰는 시대, 개발자의 일은 **무엇을 왜 만들지 판단하는 것**이라고 믿습니다.  
@@ -104,17 +104,17 @@
 
 ## 🔐 Security Labs
 
-**접근을 통제하고 → 감사 기록을 남기고 → 기록과 계정을 점검하고 → 우회 경로를 막고 → 장애를 정리하는** 보안 운영 실습 시리즈입니다.
+**접근을 통제하고 → 감사 기록을 남기고 → 기록과 계정을 점검하고 → 우회 경로를 막고 → 장애를 정리하는** 보안 운영 실습입니다. 모두 **[db-security-labs](https://github.com/yeomyaloo/db-security-labs)** 한 저장소에 있습니다.
 실습 5개는 실제 서버·DB(Oracle 23ai, SQL Server 2022 등)를 띄워 GitHub Actions 에서 매번 기대 결과와 비교해 검증하고, 그 과정에서 겪은 장애는 사례집에 정리했습니다.
 
-| 저장소 | 내용 |
+| 실습 | 내용 |
 | --- | --- |
-| [access-control-lab](https://github.com/yeomyaloo/access-control-lab) | Teleport 게이트웨이로 서버·DB 접근제어, 세션 녹화·쿼리 감사 |
-| [db-audit-lab](https://github.com/yeomyaloo/db-audit-lab) | Oracle·SQL Server 권한 분리와 네이티브 감사, 감사 기록을 공통 JSONL 로 정규화 |
-| [log-sentinel](https://github.com/yeomyaloo/log-sentinel) | SSH·웹·게이트웨이·DB 감사 로그 탐지, 자동 차단, 월간 접속기록 점검 보고서 |
-| [account-audit](https://github.com/yeomyaloo/account-audit) | Linux·Oracle·SQL Server 계정 점검(휴면·공유·과다 권한·만료·관리대장 대조), 점검 대상 30곳 기대 결과와 일치 |
-| [bypass-block-lab](https://github.com/yeomyaloo/bypass-block-lab) | 게이트웨이만 DB 접속 허용(방화벽·INVITED_NODES·로그온 트리거)과 우회 접속 탐지, 3단계 × 6개 접속 21항목 일치 |
-| [troubleshooting-casebook](https://github.com/yeomyaloo/troubleshooting-casebook) | 실습에서 실제로 겪은 장애 14건(증상 → 원인 → 조치 → 재발 방지)과 접속 장애 런북 |
+| [access-control-lab](https://github.com/yeomyaloo/db-security-labs/tree/main/access-control-lab) | Teleport 게이트웨이로 서버·DB 접근제어, 세션 녹화·쿼리 감사 |
+| [db-audit-lab](https://github.com/yeomyaloo/db-security-labs/tree/main/db-audit-lab) | Oracle·SQL Server 권한 분리와 네이티브 감사, 감사 기록을 공통 JSONL 로 정규화 |
+| [log-sentinel](https://github.com/yeomyaloo/db-security-labs/tree/main/log-sentinel) | SSH·웹·게이트웨이·DB 감사 로그 탐지, 자동 차단, 월간 접속기록 점검 보고서 |
+| [account-audit](https://github.com/yeomyaloo/db-security-labs/tree/main/account-audit) | Linux·Oracle·SQL Server 계정 점검(휴면·공유·과다 권한·만료·관리대장 대조), 점검 대상 30곳 기대 결과와 일치 |
+| [bypass-block-lab](https://github.com/yeomyaloo/db-security-labs/tree/main/bypass-block-lab) | 게이트웨이만 DB 접속 허용(방화벽·INVITED_NODES·로그온 트리거)과 우회 접속 탐지, 3단계 × 6개 접속 21항목 일치 |
+| [troubleshooting-casebook](https://github.com/yeomyaloo/db-security-labs/tree/main/troubleshooting-casebook) | 실습에서 실제로 겪은 장애 14건(증상 → 원인 → 조치 → 재발 방지)과 접속 장애 런북 |
 
 <hr />
 

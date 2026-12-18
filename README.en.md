@@ -75,7 +75,7 @@ After full-stack and front-end projects, I now build an **AI-based development s
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,java,python" />
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
   <img src="https://skillicons.dev/icons?i=spring,nodejs,mysql,postgres" />
   <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux" />
   <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
